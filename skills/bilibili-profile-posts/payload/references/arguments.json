@@ -1,0 +1,70 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "uid",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "用户UID",
+      "descriptionEn": "用户UID",
+      "example": "178360345",
+      "schema": {
+        "type": "string",
+        "description": "用户UID",
+        "title": "Uid"
+      }
+    },
+    {
+      "name": "pn",
+      "in": "query",
+      "required": false,
+      "type": "integer",
+      "descriptionZh": "页码，最大100",
+      "descriptionEn": "Page number, max 100",
+      "example": "",
+      "schema": {
+        "type": "integer",
+        "maximum": 100,
+        "minimum": 1,
+        "description": "页码，最大100/Page number, max 100",
+        "default": 1,
+        "title": "Pn"
+      }
+    },
+    {
+      "name": "ps",
+      "in": "query",
+      "required": false,
+      "type": "integer",
+      "descriptionZh": "每页数量，最大50",
+      "descriptionEn": "Page size, max 50",
+      "example": "",
+      "schema": {
+        "type": "integer",
+        "maximum": 50,
+        "minimum": 1,
+        "description": "每页数量，最大50/Page size, max 50",
+        "default": 25,
+        "title": "Ps"
+      }
+    },
+    {
+      "name": "order",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "排序方式",
+      "descriptionEn": "Order method",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "排序方式/Order method",
+        "default": "pubdate",
+        "title": "Order"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}

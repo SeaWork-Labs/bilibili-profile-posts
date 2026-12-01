@@ -1,0 +1,6 @@
+{
+  "key": "bilibili.profile.posts",
+  "slug": "bilibili-profile-posts",
+  "name": "B站个人主页视频采集",
+  "version": "1.0.1"
+}
